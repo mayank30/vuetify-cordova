@@ -3,3 +3,5 @@
 !/config.xml
 !/.gitignore
 !/README.md
+config.bat
+node_modules
